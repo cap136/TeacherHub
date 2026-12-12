@@ -7,7 +7,7 @@
    plannerUrl: the Lesson Planner a teacher's "Use in my planner" opens, until they set their own (Plans → My planner link).
    ===================================================================== */
 window.GH_CONFIG = {
-  api: '',
+  api: 'https://script.google.com/macros/s/AKfycbypNHTyi0nGUa1_VQdBAyptNgxri-VWak54L-4K1RhuTIdQndQIIv3TH2xFX4Q9-7c6/exec',
   hubUrl: 'https://cap136.github.io/TeacherHub/',
   shareUrl: 'https://cap136.github.io/TeacherHub/',
   adminUrl: 'https://cap136.github.io/TeacherHub/admin.html',
